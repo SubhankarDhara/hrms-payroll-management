@@ -1,0 +1,4 @@
+logging:
+  level:
+    com.company.hrms: INFO
+    org.springframework.security: WARN
